@@ -49,7 +49,7 @@ const projects = [
 
 const expertise = {
   frontend: ["Next.js", "React", "HTML", "CSS", "Tailwind CSS", ],
-  backend: ["backend, django"],
+  backend: ["django"],
   tools: ["Git", "GitHub", "VS Code", ],
 };
 
